@@ -73,6 +73,4 @@ The project is simulated using Icarus Verilog, with GTKWave used to inspect sign
 
 The testbench applies input stimulus to the SoC and observes the resulting outputs. Waveform dumping is enabled to support debugging and functional analysis. 
 
-AUTHOR  
-P.N.V.S.HEMANTH KUMAR
-
+Designed and Developed by P.N.V.S.Hemanth
